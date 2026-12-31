@@ -58,7 +58,13 @@ foreach ($name in "blender-anime-character", "blender-anime-face") {
 
 **最无脑方法**
 ```text
-GPT，现在确认case需求，接下来第一步试着调用Blender，确认Blender可运行后 第二步阅读{网页GPT生成的完整文件的路径}，并依次观看建模需求的png设计图，评估建模该角色可行性，然后下一步建立在建模可行之上，建模可行时请你'建模' '精细化' '绘制贴图' '设定材质' '设定骨骼'完成该角色建模；用于游戏开发，优先高模；理解我的意思吗？有不理解的就问我，注意，你需要建模的是T-Post，而不是图片上的立绘姿势；先做灰度模型出效果先；先看看两个skills[$blender-anime-character](C:\\Users\\DELL\\.codex\\skills\\blender-anime-character\\SKILL.md)  [$blender-anime-face](C:\\Users\\DELL\\.codex\\skills\\blender-anime-face\\SKILL.md)
+GPT，现在确认case需求
+接下来第一步试着调用Blender，确认Blender可运行后
+第二步阅读{网页GPT生成的完整文件的路径}，并依次观看建模需求的png设计图，评估建模该角色可行性
+然后下一步建立在建模可行之上，建模可行时请你'建模' '精细化' '绘制贴图' '设定材质' '设定骨骼'完成该角色建模；
+用于游戏开发，优先高模；理解我的意思吗？有不理解的就问我
+注意，你需要建模的是T-Post，而不是图片上的立绘姿势；先做灰度模型出效果先；
+先看看两个skills[$blender-anime-character](C:\\Users\\DELL\\.codex\\skills\\blender-anime-character\\SKILL.md)  [$blender-anime-face](C:\\Users\\DELL\\.codex\\skills\\blender-anime-face\\SKILL.md)
 ```
 
 **先做灰模**
