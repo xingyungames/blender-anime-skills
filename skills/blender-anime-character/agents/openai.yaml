@@ -1,0 +1,4 @@
+interface:
+  display_name: "二次元角色建模 · 时序魔女标准"
+  short_description: "从设定图还原、多角度眼部校验到骨骼绑定与 Unity 导入验证"
+  default_prompt: "请使用 $blender-anime-character 按时序魔女 V1.2 的质量标准制作或精修这个游戏角色。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "二次元捏脸与参数化眼睛"
+  short_description: "按原画描线构建曲面眼白、厚片眼睑与贴图虹膜，量化修正平面贴图感"
+  default_prompt: "请用 $blender-anime-face 按设定图测量眼裂并分层构建或修正眼睛，验证上睑遮挡和侧视曲率。"

@@ -1,0 +1,13 @@
+interface:
+  display_name: 建模设计图 · 八图标准
+  short_description: 按统一八图规格制作角色建模设定，校验造型一致性并交付图包与建模说明
+  default_prompt: 使用 $create-modeling-design-sheets，把这张角色图制作成用于建模的八张设计图，并附中文建模说明和下载包。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
