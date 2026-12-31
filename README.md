@@ -64,7 +64,7 @@ GPT，现在确认case需求
 然后下一步建立在建模可行之上，建模可行时请你'建模' '精细化' '绘制贴图' '设定材质' '设定骨骼'完成该角色建模；
 用于游戏开发，优先高模；理解我的意思吗？有不理解的就问我
 注意，你需要建模的是T-Post，而不是图片上的立绘姿势；先做灰度模型出效果先；
-先看看两个skills[$blender-anime-character](C:\\Users\\DELL\\.codex\\skills\\blender-anime-character\\SKILL.md)  [$blender-anime-face](C:\\Users\\DELL\\.codex\\skills\\blender-anime-face\\SKILL.md)
+先看看两个skills[$blender-anime-character]({技能详细skill md路径})  [$blender-anime-face]({技能详细skill md路径})
 ```
 
 **先做灰模**
